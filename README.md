@@ -1,2 +1,3 @@
 # Tango_History
-A Brief History of Argentine Tango
+
+This repo gives a very brief history of Tango created as part of an IT course. 
